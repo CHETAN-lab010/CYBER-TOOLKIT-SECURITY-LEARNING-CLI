@@ -1,17 +1,19 @@
 import base64
 
 def run():
-    print("\n[1] Encode")
-    print("[2] Decode")
+    print("\n1. Encode")
+    print("2. Decode")
     choice = input("Select: ")
-    data = input("Enter text: ")
+    data = input("Text: ")
 
     try:
         if choice == "1":
-            print(base64.b64encode(data.encode()).decode())
+            result = base64.b64encode(data.encode()).decode()
         elif choice == "2":
-            print(base64.b64decode(data).decode())
+            result = base64.b64decode(data, validate=True).decode()
         else:
-            print("Invalid option")
+            print("Invalid choice")
+            return
+        print("\nResult:", result)
     except Exception:
         print("Invalid input")

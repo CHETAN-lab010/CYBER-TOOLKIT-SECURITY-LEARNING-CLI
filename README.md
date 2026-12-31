@@ -1,13 +1,17 @@
-# CHETAN CYBER LAB
+# CHETAN CYBER TOOLKIT V2
 
-Cyber Security Learning Toolkit
+A Python-based Cyber Security Learning CLI.
 
 ## Features
-- Base64 Encoder / Decoder
+- Base64 Encoder and Decoder
 - SHA256 Hash Generator
-- Python CLI Interface
+- File Integrity Checker
+- Cyber Security Lessons
+
+## Requirements
+Python 3
 
 ## Run
 python main.py
 
-Educational use only.
+Educational and defensive security use only.

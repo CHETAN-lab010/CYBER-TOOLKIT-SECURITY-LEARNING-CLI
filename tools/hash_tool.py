@@ -1,6 +1,5 @@
 import hashlib
 
 def run():
-    text = input("Enter text: ")
-    result = hashlib.sha256(text.encode()).hexdigest()
-    print("\nSHA256:", result)
+    data = input("Enter text: ")
+    print("\nSHA256:", hashlib.sha256(data.encode()).hexdigest())
